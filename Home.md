@@ -18,4 +18,4 @@
 
 **3.** This section displays information about the current project. You can create commands, events, procedures, and functions by using the respective buttons and they will be shown in the respective dropdown list.
 
-**4.** This section is where you define information about the plugin you are creating. You can specify the plugin's name, version, author, and description. The 'Output dir' field is the directory in which the plugin will be built. When you are ready to build the plugin, click the build plugin button at the bottom and you will find the plugin jar in a folder in the output directory.
+**4.** This section is where you define information about the plugin you are creating. You can specify the plugin's name, version, author, and description. The 'Output dir' field is the directory in which the plugin will be built, click the text field to change it. When you are ready to build the plugin, click the build plugin button at the bottom and you will find the plugin jar in a folder in the output directory.
