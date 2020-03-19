@@ -5,7 +5,7 @@
 * Discord: https://discord.gg/ugkvGpu
 
 ### Installation
-1. Install Java 8
+1. Install Oracle [JRE 8](https://www.oracle.com/java/technologies/javase-jre8-downloads.html) or [JDK 8](https://www.oracle.com/java/technologies/javase-jdk8-downloads.html)
 2. Download the latest Visual Bukkit jar
 3. Double click the jar to run the program  
 
