@@ -1,6 +1,6 @@
 ## Welcome to the VisualBukkit wiki!
 
-### Quick Links:
+### Quick Links
 * Download: https://github.com/OfficialDonut/VisualBukkit/releases 
 * Discord: https://discord.gg/ugkvGpu
 
