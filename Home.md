@@ -10,11 +10,11 @@
 3. Double click the jar to run the program  
 
 ### Getting Started
-![](https://i.imgur.com/4l5g4PI.png)
+![](https://i.imgur.com/oW6mMWJ.png)
 
 **1.** This section is where you will find all blocks, hovering over a block with your cursor will display information about that block. There are two types of blocks: statements and expressions. Statement blocks such as the broadcast block can be dragged and dropped into the block area in the section to the right. Expression blocks such as the string block must be placed in parameter slots of a compatible type e.g. you can only place the string block in a string parameter.
 
-**2.** This section allows you to filter which blocks are shown in the list. The first choice box filters blocks by their category and the second choice box filters for blocks that are related to an event. Use the check boxes to toggle whether statements, expressions, or both are shown. The search bar will search for blocks based on their name.
+**2.** This section allows you to filter which blocks are shown in the list. The first choice box filters blocks by their category, the second choice box filters for blocks that are related to an event, and the last choice box filters expressions based on what type of value they return. Use the check boxes to toggle whether statements, expressions, or both are shown. The search bar will search for blocks based on their name.
 
 **3.** This section displays information about the current project. You can create commands, events, procedures, and functions by using the respective buttons and they will be shown in the respective dropdown list.
 
