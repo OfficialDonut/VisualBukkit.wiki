@@ -9,7 +9,7 @@
 * [Video Examples](#video-examples)
 
 ## Getting Started
-![](https://i.imgur.com/WWTXvDi.png)
+![](https://i.imgur.com/YnLLdf2.png)
 
 **1.** This section is where you will find all blocks, hovering over a block with your cursor will display information about that block. There are two types of blocks: statements and expressions. Statement blocks such as the broadcast block can be dragged and dropped into the block area in the section to the right. Expression blocks such as the string block must be placed in parameter slots of a compatible type e.g. you can only place the string block in a string parameter.
 
