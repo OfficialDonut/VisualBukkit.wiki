@@ -5,8 +5,14 @@
 * [Discord](https://discord.gg/ugkvGpu)
 
 #### Wiki Contents
-* [Getting Started](#getting-started)
-* [Video Examples](#video-examples)
+* [Home](https://github.com/OfficialDonut/VisualBukkit/wiki)
+* [Syntax](https://github.com/OfficialDonut/VisualBukkit/wiki/Syntax)
+* [Variables](https://github.com/OfficialDonut/VisualBukkit/wiki/Variables)
+* [Commands](https://github.com/OfficialDonut/VisualBukkit/wiki/Commands)
+* [Plugin Config](https://github.com/OfficialDonut/VisualBukkit/wiki/Plugin-Config)
+* [Procedures & Functions](https://github.com/OfficialDonut/VisualBukkit/wiki/Procedures-&-Functions)
+* [Databases](https://github.com/OfficialDonut/VisualBukkit/wiki/Databases)
+* [Video Examples](https://github.com/OfficialDonut/VisualBukkit/wiki/Video-Examples)
 
 ## Getting Started
 ![](https://i.imgur.com/YnLLdf2.png)
@@ -18,11 +24,3 @@
 **3.** This section displays information about the current project. You can create commands, events, procedures, and functions by using the respective buttons and they will be shown in the respective dropdown list.
 
 **4.** This section is where you define information about the plugin you are creating. You can specify the plugin's name, version, author, and description. The 'Output dir' field is the directory in which the plugin will be built, click the text field to change it (by default it is in the project directory). When you are ready to build the plugin, click the build plugin button at the bottom and you will find the plugin jar and a src folder in the output directory. Use the test plugin button to do limited testing of your plugin before deploying it on your server.
-
-## Video Examples
-* [HelloWorld Command](helloworld-command)
-* [Simple GUI](simple-gui)
-#### HelloWorld Command
-[![](https://i.imgur.com/dCZVBVo.png)](https://drive.google.com/file/d/1r7EG81dCFW11b4cdpPHPD0fEKPprjWd9/view?usp=sharing "HelloWorld Command")
-#### Simple GUI
-[![](https://i.imgur.com/kI0ilQH.png)](https://drive.google.com/file/d/1kdksMXKDdV26dc4Ep7xR6qmpNOwsrGlv/view?usp=sharing "Simple GUI")
