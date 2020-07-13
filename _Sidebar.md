@@ -1,4 +1,5 @@
 ### Documentation
+* [Home](https://github.com/OfficialDonut/VisualBukkit/wiki)
 * [Syntax](https://github.com/OfficialDonut/VisualBukkit/wiki/Syntax)
 * [Variables](https://github.com/OfficialDonut/VisualBukkit/wiki/Variables)
 * [Commands](https://github.com/OfficialDonut/VisualBukkit/wiki/Commands)
