@@ -4,8 +4,7 @@
 * [Download](https://github.com/OfficialDonut/VisualBukkit/releases)
 * [Discord](https://discord.gg/ugkvGpu)
 
-#### Wiki Contents
-* [Home](https://github.com/OfficialDonut/VisualBukkit/wiki)
+#### Documentation
 * [Syntax](https://github.com/OfficialDonut/VisualBukkit/wiki/Syntax)
 * [Variables](https://github.com/OfficialDonut/VisualBukkit/wiki/Variables)
 * [Commands](https://github.com/OfficialDonut/VisualBukkit/wiki/Commands)
