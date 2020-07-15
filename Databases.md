@@ -12,6 +12,6 @@ To get the result of query use the 'SQL Query Result Set' expression.
 
 ![](https://i.imgur.com/4wHarEs.png)
 
-When creating SQL statements, `?` can be used as a placeholder and set its value using the `Set SQL Parameter` statement. Placeholders are especially important to use when dealing with player input in order to prevent SQL injection. Note that the parameter indices start at 1.
+When creating SQL statements, `?` can be used as a placeholder and its value can be set with the `Set SQL Parameter` statement. Placeholders are especially important to use when dealing with player input in order to prevent SQL injection. Note that the parameter indices start at 1.
 
 ![](https://i.imgur.com/31btRy1.png)
