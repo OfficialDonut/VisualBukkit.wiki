@@ -1,6 +1,7 @@
 ### Documentation
 * [Home](https://github.com/OfficialDonut/VisualBukkit/wiki)
 * Syntax
+  * [Basics](https://github.com/OfficialDonut/VisualBukkit/wiki/Basics)
   * [Variables](https://github.com/OfficialDonut/VisualBukkit/wiki/Variables)
   * [If Statements](https://github.com/OfficialDonut/VisualBukkit/wiki/If-Statements)
   * [Loops](https://github.com/OfficialDonut/VisualBukkit/wiki/Loops)
