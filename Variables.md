@@ -1,4 +1,4 @@
-Variables are used to store a value and to later retrieve the stored value. Visual Bukkit has local variables and two types of global variables: non-persistent and persistent.
+Variables are used to store a value and to later retrieve the stored value. Visual Bukkit has 3 types of variables: local, non-persistent, and persistent.
 
 ### Local Variables
 Local variables are simple variables that are identified with a name.
@@ -9,7 +9,7 @@ This code sets the value of the variable `my cool variable` to 12345. Broadcasti
 
 The scope of a local variable is the event/command in which it is used, meaning the variable will be deleted when the event/command has completed.
 
-### Global Variables
+### Global Variables (non-persistent and persistent)
 Unlike local variables, the scope of global variables is the entire plugin. Non-persistent variables will store their value while the server is running but they are deleted when the server stops. Persistent variables are the same as non-persistent variables but their value will be saved in the data.yml file when the server stops.
 
 Global variables are also different than local variables because they are identified by any number of objects, not just a simple name.
