@@ -16,4 +16,4 @@ Global variables are also different than local variables because they are identi
 
 ![](https://i.imgur.com/VJO0SXO.png)
 
-This code sets and broadcasts a persistent variable identified by the string "money" and the event player to 12345.
+This code sets and broadcasts a persistent variable identified by 2 arguments: the string "money" and the event player.
