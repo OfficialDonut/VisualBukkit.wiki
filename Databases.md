@@ -6,7 +6,7 @@ After initializing the database connections, the `Open Database Connection` stat
 
 ![](https://i.imgur.com/N1O0IbZ.png)
 
-To get the result of query use the 'SQL Query Result Set' expression.
+To get the result of query use the `SQL Query Result Set` expression.
 
 ![](https://i.imgur.com/4wHarEs.png)
 
