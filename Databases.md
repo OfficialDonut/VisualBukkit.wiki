@@ -1,5 +1,3 @@
-Note: This tutorial assumes that you are familiar with [SQL](https://www.w3schools.com/sql/).
-
 To begin interacting with a database, you must first initialize the connections to it (this is typically done when the plugin enables).
 
 ![](https://i.imgur.com/r3EvkpF.png)
