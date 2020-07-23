@@ -1,4 +1,4 @@
-Variables are used to store a value and to later retrieve the stored value. In Visual Bukkit there are several different types of variables:
+Variables are used to store a value and to later retrieve the stored value. In Visual Bukkit there are several different types:
 * Local
 * Global
   * Non-persistent
