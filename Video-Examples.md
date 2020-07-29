@@ -1,6 +1,6 @@
 ### Video Examples
-* [HelloWorld Command](helloworld-command)
-* [Simple GUI](simple-gui)
+* [HelloWorld Command](#helloworld-command)
+* [Simple GUI](#simple-gui)
 
 ### HelloWorld Command
 [![](https://i.imgur.com/dCZVBVo.png)](https://drive.google.com/file/d/1r7EG81dCFW11b4cdpPHPD0fEKPprjWd9/view?usp=sharing "HelloWorld Command")
