@@ -12,4 +12,5 @@
   * [Plugin Config](https://github.com/OfficialDonut/VisualBukkit/wiki/Plugin-Config)
 * Miscellaneous
   * [Databases](https://github.com/OfficialDonut/VisualBukkit/wiki/Databases)
+  * [Extensions](https://github.com/OfficialDonut/VisualBukkit/wiki/Extensions)
   * [Video Examples](https://github.com/OfficialDonut/VisualBukkit/wiki/Video-Examples)
