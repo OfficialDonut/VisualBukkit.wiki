@@ -3,7 +3,7 @@
 #### Attributes
 * Command - the command name (do not include arguments)
 * Aliases - alternative names for the command (comma separated)
-* Description - a description of the command (visible in-game with /help <command>)
+* Description - a description of the command (visible in-game with /help \<command\>)
 * Permission - the permission required to use the command
 * Perm-message - the message shown when permission is denied
 
