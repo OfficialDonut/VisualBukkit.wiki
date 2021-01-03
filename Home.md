@@ -15,6 +15,5 @@
   * [Commands](https://github.com/OfficialDonut/VisualBukkit/wiki/Commands)
   * [Procedures & Functions](https://github.com/OfficialDonut/VisualBukkit/wiki/Procedures-&-Functions)
 * Miscellaneous
-  * [Shortcuts](https://github.com/OfficialDonut/VisualBukkit/wiki/Shortcuts)
   * [Databases](https://github.com/OfficialDonut/VisualBukkit/wiki/Databases)
   * [Extensions](https://github.com/OfficialDonut/VisualBukkit/wiki/Extensions)
