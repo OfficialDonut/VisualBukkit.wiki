@@ -13,6 +13,7 @@
 * Plugin Components
   * [Events](https://github.com/OfficialDonut/VisualBukkit/wiki/Events)
   * [Commands](https://github.com/OfficialDonut/VisualBukkit/wiki/Commands)
+  * [GUIs](https://github.com/OfficialDonut/VisualBukkit/wiki/GUIs)
   * [Procedures & Functions](https://github.com/OfficialDonut/VisualBukkit/wiki/Procedures-&-Functions)
 * Miscellaneous
   * [Databases](https://github.com/OfficialDonut/VisualBukkit/wiki/Databases)
