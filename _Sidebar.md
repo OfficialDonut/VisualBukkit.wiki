@@ -9,6 +9,7 @@
   * [Events](https://github.com/OfficialDonut/VisualBukkit/wiki/Events)
   * [Commands](https://github.com/OfficialDonut/VisualBukkit/wiki/Commands)
   * [Procedures & Functions](https://github.com/OfficialDonut/VisualBukkit/wiki/Procedures-&-Functions)
+  * [GUIs](https://github.com/OfficialDonut/VisualBukkit/wiki/GUIs)
 * Miscellaneous
   * [Databases](https://github.com/OfficialDonut/VisualBukkit/wiki/Databases)
   * [Extensions](https://github.com/OfficialDonut/VisualBukkit/wiki/Extensions)
