@@ -36,4 +36,5 @@ Plugin development buttons:
 | ctrl + shift + z | redo |
 | ctrl + c | copy selected block |
 | ctrl + x | cut selected block |
+| ctrl + v | paste block at cursor
 | delete | delete selected block |
