@@ -37,4 +37,7 @@ Plugin development buttons:
 | ctrl + c | copy selected block |
 | ctrl + x | cut selected block |
 | ctrl + v | paste block at cursor
+| ctrl + scroll up/down | zoom in/out |
+| ctrl + `-` | zoom out
+| ctrl + `+` | zoom in
 | delete | delete selected block |
