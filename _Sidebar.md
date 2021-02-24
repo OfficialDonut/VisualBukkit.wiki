@@ -15,3 +15,4 @@
   * [Databases](https://github.com/OfficialDonut/VisualBukkit/wiki/Databases)
   * [Extensions](https://github.com/OfficialDonut/VisualBukkit/wiki/Extensions)
   * [Videos](https://github.com/OfficialDonut/VisualBukkit/wiki/Videos)
+  * [Programming Concepts](https://github.com/OfficialDonut/VisualBukkit/wiki/Programming-Concepts)
