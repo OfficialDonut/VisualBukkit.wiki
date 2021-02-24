@@ -3,8 +3,7 @@
 * Syntax
   * [Basics](https://github.com/OfficialDonut/VisualBukkit/wiki/Basics)
   * [Variables](https://github.com/OfficialDonut/VisualBukkit/wiki/Variables)
-  * [If Statements](https://github.com/OfficialDonut/VisualBukkit/wiki/If-Statements)
-  * [Loops](https://github.com/OfficialDonut/VisualBukkit/wiki/Loops)
+  * [Control Structures](https://github.com/OfficialDonut/VisualBukkit/wiki/Control-Structures)
 * Plugin Components
   * [Events](https://github.com/OfficialDonut/VisualBukkit/wiki/Events)
   * [Commands](https://github.com/OfficialDonut/VisualBukkit/wiki/Commands)
@@ -15,4 +14,3 @@
   * [Databases](https://github.com/OfficialDonut/VisualBukkit/wiki/Databases)
   * [Extensions](https://github.com/OfficialDonut/VisualBukkit/wiki/Extensions)
   * [Videos](https://github.com/OfficialDonut/VisualBukkit/wiki/Videos)
-  * [Programming Concepts](https://github.com/OfficialDonut/VisualBukkit/wiki/Programming-Concepts)
