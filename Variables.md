@@ -1,26 +1,11 @@
-Variables are used to store a value and to later retrieve the stored value. There are several different types of variables:
-* Simple
-  * Local
-  * Global
-  * Persistent
-* Complex
-  * Local
-  * Global
-  * Persistent
+Variables are used to store a value and to later retrieve the stored value.
 
-| Type | Description |
-| ---------| ------ |
-| Simple |  identified with a simple string |
-| Complex | identified with an arbitrary list of objects |
-| Local | deleted when the event/command has completed |
-| Global | deleted when the server shuts down |
-| Persistent | saved across server restarts |
+### Simple Local Variables
+Simple local variables are identified with a simple name and are local to the plugin component (command, event listener, etc.) in which they are used. For example, if you use a simple local variable in a command, the value will be reset each time the command runs.
 
-### Examples
-Assigning a simple local variable:
+![](https://i.imgur.com/u7URUkI.png)
 
-![](https://i.imgur.com/90968VS.png)
+### Complex Variables
+Unlike simple local variables, complex variables are identified with a simple name along with an arbitrary list of objects. Furthermore, complex variables are global meaning their value will not be reset until the server stops. If you want the value of a complex variable to be saved across server restarts then change the variable's mode option to 'persistent'.
 
-Assigning a complex persistent variable:
-
-![](https://i.imgur.com/Cj0tDCv.png)
+![](https://i.imgur.com/W95NfkL.png)
