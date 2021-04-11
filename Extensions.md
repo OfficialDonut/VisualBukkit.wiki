@@ -1,3 +1,10 @@
+## Download
+| Name  | Link |
+| ------------- | ------------- |
+| bStats  | https://www.dropbox.com/s/3g0xrkw1ojkgjhv/bStats-extension-1.0.0.jar?dl=0  |
+| PlaceholderAPI  | https://www.dropbox.com/s/n76o5mavx8clmz3/PlaceholderAPI-extension-1.0.0.jar?dl=0  |
+| Vault | https://www.dropbox.com/s/k5e4chcdh45d65a/Vault-extension-1.0.0.jar?dl=0 |
+
 ## Installing Extensions
 1. Launch Visual Bukkit
 2. Navigate to `Extensions > Manage`
