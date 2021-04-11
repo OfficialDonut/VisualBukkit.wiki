@@ -1,11 +1,11 @@
-![](https://i.imgur.com/XlJx2vK.png)
+![](https://i.imgur.com/WhA9ut1.png)
 
 #### Attributes
-* Command - the command name (do not include arguments)
+* Name - the command name (do not include arguments)
 * Aliases - alternative names for the command (comma separated)
 * Description - a description of the command (visible in-game with /help \<command\>)
 * Permission - the permission required to use the command
-* Perm-message - the message shown when permission is denied
+* Permission Message - the message shown when permission is denied
 
 #### Useful Blocks
 `Command Sender`  
