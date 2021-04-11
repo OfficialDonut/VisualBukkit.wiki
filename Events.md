@@ -1,14 +1,9 @@
 ### Basics
-Events run every time something specific occurs on the server. For example, the BlockBreakEvent is triggered every time a player breaks a block.
+Event listeners run every time something specific occurs on the server. For example, the BlockBreakEvent is triggered every time a player breaks a block.
 
-![](https://i.imgur.com/pQQW0w8.png)
+![](https://i.imgur.com/dxyoTNJ.png)
 
 ### Cancelling Events
-Use `Cancel Event` to stop an event from occurring (this cannot be used for all events).
+Many events have a 'Set Cancelled' block which stops the event from occurring (not all events can be cancelled).
 
-![](https://i.imgur.com/nRiDnvq.png)
-
-### Event Expressions
-Event blocks provide information about an event. For example, `Event Player` represents the player involved in an event.
-
-![](https://i.imgur.com/Y8jgtqV.png)
+![](https://i.imgur.com/IePuDVE.png)
