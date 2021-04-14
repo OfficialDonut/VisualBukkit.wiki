@@ -1,9 +1,9 @@
 ## Download
 | Name  | Link |
 | ------------- | ------------- |
-| bStats  | https://www.dropbox.com/s/3g0xrkw1ojkgjhv/bStats-extension-1.0.0.jar?dl=0  |
-| PlaceholderAPI  | https://www.dropbox.com/s/n76o5mavx8clmz3/PlaceholderAPI-extension-1.0.0.jar?dl=0  |
-| Vault | https://www.dropbox.com/s/k5e4chcdh45d65a/Vault-extension-1.0.0.jar?dl=0 |
+| bStats  | https://www.dropbox.com/s/v15b251gcvmghez/bStats-extension-1.0.0.jar?dl=0 |
+| PlaceholderAPI  | https://www.dropbox.com/s/rpwtrvy9dbya6c3/PlaceholderAPI-extension-1.0.0.jar?dl=0 |
+| Vault | https://www.dropbox.com/s/u6wab9b5b3g1xe6/Vault-extension-1.0.0.jar?dl=0 |
 
 ## Install
 1. Launch Visual Bukkit
@@ -90,7 +90,7 @@ There are several block classes that you can extend:
 Call `BlockRegistry#register(String packageName, ClassLoader classLoader, ResourceBundle resourceBundle)` to register all block classes within the specified package.
 
 ### Generate Blocks
-* [Download the block generator jar](https://www.dropbox.com/s/vxs7kb0qa64rgk3/BlockGenerator-3.0.0.jar?dl=0)
+* [Download the block generator jar](https://www.dropbox.com/s/w4em41nsy5fb4mv/BlockGenerator-1.0.0.jar?dl=0)
 * The generator must be run with Java 8
 * A Spigot jar and any jars containing classes for which you want to generate blocks must be on the classpath
 * The generator reads from a script file which tells the generator for which classes to generate blocks
