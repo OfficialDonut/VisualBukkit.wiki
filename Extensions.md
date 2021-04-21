@@ -1,7 +1,7 @@
 ## Download
 | Name  | Link |
 | ------------- | ------------- |
-| bStats  | https://www.dropbox.com/s/v15b251gcvmghez/bStats-extension-1.0.0.jar?dl=0 |
+| bStats  | https://www.dropbox.com/s/7cwgycg9lj8ir4e/bStats-extension-1.0.1.jar?dl=0 |
 | PlaceholderAPI  | https://www.dropbox.com/s/rpwtrvy9dbya6c3/PlaceholderAPI-extension-1.0.0.jar?dl=0 |
 | Vault | https://www.dropbox.com/s/u6wab9b5b3g1xe6/Vault-extension-1.0.0.jar?dl=0 |
 
