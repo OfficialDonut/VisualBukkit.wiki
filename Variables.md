@@ -1,7 +1,7 @@
 Variables are used to store a value and to later retrieve the stored value.
 
-### Simple Local Variables
-Simple local variables are identified with a simple name and are local to the plugin component (command, event listener, etc.) in which they are used. For example, if you use a simple local variable in a command, the value will be reset each time the command runs.
+### Simple Variables
+Simple variables are identified with a simple name. There are two types of simple variables: local and global. Simple local variables are "local" to the plugin component (command, event listener, etc.) in which they are used. For example, if you use a simple local variable in a command, the value will be reset each time the command runs. On the other hand, simple global variables will keep their value until the server stops.
 
 ![](https://i.imgur.com/u7URUkI.png)
 
