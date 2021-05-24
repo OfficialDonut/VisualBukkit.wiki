@@ -169,7 +169,7 @@ org.bukkit.scoreboard
 ```
 </details>
 
-The generator will output `Blocks.json` which contains the JSON representation of the blocks along with a language file `Blocks.properties' which contains the properties of the blocks.
+The generator will output `Blocks.json` which contains the JSON representation of the blocks along with a language file `Blocks.properties` which contains the properties of the blocks.
 
 In your extension class call `BlockRegistry#register(VisualBukkitExtension extension, JSONArray blockArray, ResourceBundle resourceBundle)` to register the generated blocks where the JSONArray is created from the contents of the output file from the block generator.
 
