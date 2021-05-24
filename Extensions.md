@@ -80,9 +80,9 @@ public class ExampleExtension extends VisualBukkitExtension {
 
 ### Manually Define Blocks
 There are several block classes that you can extend:
-* PluginComponent
 * Expression
 * Statement
+  * PluginComponent
   * Container
 
 [Examples of blocks manually defined in Visual Bukkit.](https://github.com/OfficialDonut/VisualBukkit/tree/master/VB-Application/src/main/java/com/gmail/visualbukkit/blocks/definitions)
@@ -90,11 +90,7 @@ There are several block classes that you can extend:
 Call `BlockRegistry#register(String packageName, ClassLoader classLoader, ResourceBundle resourceBundle)` to register all block classes within the specified package.
 
 ### Generate Blocks
-* [Download the block generator jar](https://www.dropbox.com/s/w4em41nsy5fb4mv/BlockGenerator-1.0.0.jar?dl=0)
-* The generator must be run with Java 8
-* A Spigot jar and any jars containing classes for which you want to generate blocks must be on the classpath
-* The generator reads from a script file which tells the generator for which classes to generate blocks
-* The generator outputs a file containing the blocks formatted in a JSON array and a lang file containing the block properties
+[Download the block generator jar](https://www.dropbox.com/s/f0c04j4oov3fg4d/BlockGenerator.jar?dl=0)
 
 Invocation arguments:  
 `<script file> <block output file> <lang output file>`
