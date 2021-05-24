@@ -107,9 +107,71 @@ There are several block classes that you can extend:
 Call `BlockRegistry#register(VisualBukkitExtension extension, String packageName, ResourceBundle resourceBundle)` to register all block classes within the specified package.
 
 ### Generate Blocks
-1. [Download the block generator jar](https://www.dropbox.com/s/f0c04j4oov3fg4d/BlockGenerator.jar?dl=0)
-2. Generate the blocks
-3. Call `BlockRegistry#register(VisualBukkitExtension extension, JSONArray blockArray, ResourceBundle resourceBundle)` to register the generated blocks where the JSONArray is created from the contents of the output file from the block generator.
+[Download the block generator jar](https://www.dropbox.com/s/f0c04j4oov3fg4d/BlockGenerator.jar?dl=0).
+
+The generator is a doclet so to use it, you need to run the Javadoc Tool.
+
+Example Invocation:
+
+`javadoc @options.txt`
+<details>
+  <summary>Options.txt</summary>
+
+```
+-docletpath BlockGenerator.jar
+-doclet com.gmail.visualbukkit.generator.GeneratorDoclet
+-sourcepath ../src/main/java
+-d GeneratorOutput
+-deprecated
+--ignore-source-errors
+
+org.bukkit
+org.bukkit.advancement
+org.bukkit.attribute
+org.bukkit.block
+org.bukkit.block.banner
+org.bukkit.block.data
+org.bukkit.block.data.type
+org.bukkit.block.structure
+org.bukkit.boss
+org.bukkit.enchantments
+org.bukkit.entity
+org.bukkit.entity.memory
+org.bukkit.entity.minecart
+org.bukkit.event.block
+org.bukkit.event.enchantment
+org.bukkit.event.entity
+org.bukkit.event.hanging
+org.bukkit.event.inventory
+org.bukkit.event.player
+org.bukkit.event.raid
+org.bukkit.event.server
+org.bukkit.event.vehicle
+org.bukkit.event.weather
+org.bukkit.event.world
+org.bukkit.inventory
+org.bukkit.inventory.meta
+org.bukkit.loot
+org.bukkit.map
+org.bukkit.potion
+org.bukkit.projectiles
+org.bukkit.scoreboard
+
+../src/main/java/org/bukkit/command/CommandSender.java
+../src/main/java/org/bukkit/command/BlockCommandSender.java
+../src/main/java/org/bukkit/command/ConsoleCommandSender.java
+../src/main/java/org/bukkit/permissions/Permissible.java
+../src/main/java/org/bukkit/permissions/ServerOperator.java
+../src/main/java/org/bukkit/util/BoundingBox.java
+../src/main/java/org/bukkit/util/EulerAngle.java
+../src/main/java/org/bukkit/util/RayTraceResult.java
+../src/main/java/org/bukkit/util/Vector.java
+```
+</details>
+
+The generator will output `Blocks.json` which contains the JSON representation of the blocks along with a language file `Blocks.properties' which contains the properties of the blocks.
+
+In your extension class call `BlockRegistry#register(VisualBukkitExtension extension, JSONArray blockArray, ResourceBundle resourceBundle)` to register the generated blocks where the JSONArray is created from the contents of the output file from the block generator.
 
 ### Block Resource Bundles
 For both manually defined and generated blocks you must specify the resource bundle that contains the properties of the blocks.
