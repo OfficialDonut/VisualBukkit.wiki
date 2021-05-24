@@ -53,6 +53,23 @@ import com.gmail.visualbukkit.extensions.VisualBukkitExtension;
 
 public class ExampleExtension extends VisualBukkitExtension {
 
+    public ExampleExtension() {
+        // register blocks
+        // do anything else that needs to be done when the extension is first loaded
+    }
+
+    @Override
+    public void activate() {
+        // this runs when a project that has this extension enabled loads
+        // you probably do not need to use this
+    }
+
+    @Override
+    public void deactivate() {
+        // this runs when a project that does not have this extension enabled loads (if this extension is activated)
+        // you probably do not need to use this
+    }
+
     @Override
     public String getName() {
         return "Example";
@@ -60,7 +77,7 @@ public class ExampleExtension extends VisualBukkitExtension {
 
     @Override
     public String getVersion() {
-        return "1.0.0";
+        return "1.0";
     }
 
     @Override
@@ -74,8 +91,8 @@ public class ExampleExtension extends VisualBukkitExtension {
     }
 }
 ```
-* The methods `getName()`, `getVersion()`, `getAuthor()`, and `getDescription()` must be implemented in this class, and the information provided by them is displayed in the extension viewer.
-* You may optionally override the `setupInfoPane(GridPane gridPane)` method if you wish to add more information in the extension viewer.
+* The methods `getName()`, `getVersion()`, `getAuthor()`, and `getDescription()` must be implemented in this class (the information provided by them is displayed in the extension viewer).
+* You may optionally override the methods `activate()`, `deactivate()`, and `setupInfoPane(GridPane gridPane)` if needed.
 * In the constructor of this class you should call BlockRegistry method(s) to register blocks for your extension.
 
 ### Manually Define Blocks
@@ -87,70 +104,21 @@ There are several block classes that you can extend:
 
 [Examples of blocks manually defined in Visual Bukkit.](https://github.com/OfficialDonut/VisualBukkit/tree/master/VB-Application/src/main/java/com/gmail/visualbukkit/blocks/definitions)
 
-Call `BlockRegistry#register(String packageName, ClassLoader classLoader, ResourceBundle resourceBundle)` to register all block classes within the specified package.
+Call `BlockRegistry#register(VisualBukkitExtension extension, String packageName, ResourceBundle resourceBundle)` to register all block classes within the specified package.
 
 ### Generate Blocks
-[Download the block generator jar](https://www.dropbox.com/s/f0c04j4oov3fg4d/BlockGenerator.jar?dl=0)
-
-Invocation arguments:  
-`<script file> <block output file> <lang output file>`
-
-Example invocation:  
-`java -cp ./* com.gmail.visualbukkit.generator.Driver script.txt Blocks.json Blocks.properties`
-
-<details>
-<summary>Script Options</summary>
-
-```
-#category <category>
-        The category of the blocks
-
-#plugin-module <module name>
-        The plugin module required for the blocks
-
-#include-deprecated
-        Generate blocks for deprecated classes/methods
-
-#reset
-        Reset the values of #category, #plugin-module, #include-deprecated
-
-#alias
-<name.of.Class1=Class1 Alias>
-<name.of.Class2=Class2 Alias>
-<...>
-        Defines class aliases
-
-#blacklist
-<blacklisted item 1>
-<blacklisted item 2>
-<...>
-        Blocks will not be generated for items in the blacklist
-
-#class
-<name.of.Class1>
-<name.of.Class2>
-<...>
-        Generate blocks for the specified classes
-
-#package
-<name.of.package1>
-<name.of.package2>
-<...>
-        Generate blocks for all classes in the specified packages
-```
-
-</details>
-
-Call `BlockRegistry#register(JSONArray array, ResourceBundle resourceBundle)` to register generated blocks where the JSONArray is created from the contents of the output file from the block generator.
+1. [Download the block generator jar](https://www.dropbox.com/s/f0c04j4oov3fg4d/BlockGenerator.jar?dl=0)
+2. Generate the blocks
+3. Call `BlockRegistry#register(VisualBukkitExtension extension, JSONArray blockArray, ResourceBundle resourceBundle)` to register the generated blocks where the JSONArray is created from the contents of the output file from the block generator.
 
 ### Block Resource Bundles
 For both manually defined and generated blocks you must specify the resource bundle that contains the properties of the blocks.
 ```properties
-blockID.category=The Block Category
-blockID.parameters=Param1 Name,Param2 Name,Param3 Name
+blockID.descr=A description of the block
+blockID.param=Param1 Name,Param2 Name,Param3 Name
 blockID.title=The Block Title
 ```
-The category property is optional, but the title property is required and the number of parameter names must match the number of parameters the block has.
+The description property is optional, but the title property is required and the number of parameter names must match the number of parameters the block has.
 
 ### Deploy the extension
 The last step is to compile the extension into a jar. The jar must have a manifest file with the `main-class` attribute set to the class extending `VisualBukkitExtension`. Remember to shade any external dependencies that are required by the extension but do not shade Visual Bukkit.
