@@ -109,7 +109,7 @@ Call `BlockRegistry#register(VisualBukkitExtension extension, String packageName
 ### Generate Blocks
 [Download the block generator jar](https://www.dropbox.com/s/f0c04j4oov3fg4d/BlockGenerator.jar?dl=0).
 
-The generator is a doclet so to use it, you need to run the Javadoc Tool.
+The generator is a doclet so run the Javadoc Tool to use it.
 
 Example Invocation:
 
