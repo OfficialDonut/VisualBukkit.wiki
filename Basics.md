@@ -1,4 +1,4 @@
-![](https://i.imgur.com/6TS8frB.png)
+![](https://i.imgur.com/x7uVJIw.png)
 
 ## Editor Components
 #### Menu Bar (top)
@@ -6,13 +6,14 @@
 * Edit - editing actions (undo and redo)
 * Extensions - extension management
 * Settings - general settings for Visual Bukkit
-* Support - links to where you can get help
+* Help - links to where you can get help
 
 #### Button Bar (bottom)
 * Add Component - adds a plugin component to the project (command, event listener, etc.)
 * Plugin Settings - opens menu for customizing plugin attributes
 * Resource Files - opens the resource files folder, files here will be copied to the plugin folder on the server
 * Build Plugin - builds the plugin jar
+* Deploy Plugin - deploys the plugin to the connected localhost server
 * Log - opens the Visual Bukkit log
 
 #### Block Selector (left panel)
