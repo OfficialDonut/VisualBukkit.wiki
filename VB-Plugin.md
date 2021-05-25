@@ -1,9 +1,9 @@
-### Installation
+## Installation
 1. Download the Visual Bukkkt plugin jar
 2. Add the plugin to a localhost server
-3. The plugin will automatically connect to the Visual Bukkit app when the server starts (if the app is running). The connection can be reestablished at any time with `/vb connect`.
+3. The plugin will automatically connect to the Visual Bukkit app when the server starts (if the app is running). The connection can be re-established at any time with the command `/vb connect`.
 
-### Commands
+## Commands
 
 | Command | Description |
 | ---------| ------ |
@@ -13,6 +13,6 @@
 | /vb export loc | exports current location |
 | /vb export block-loc | exports target block location |
 | /vb name <string> | sets name of held item |
-| /vb lore <string> | sets lore of held item (line separator: '|') |
+| /vb lore <string> | sets lore of held item (line separator: '\|') |
 
 The permission to use Visual Bukkit commands is `vb.command` (defaults to ops).
