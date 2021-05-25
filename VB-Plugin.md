@@ -16,3 +16,10 @@
 | /vb lore <string> | sets lore of held item (line separator: '\|') |
 
 The permission to use Visual Bukkit commands is `vb.command` (defaults to ops).
+
+## Deploy Plugin To Server
+1. Make sure the server to which you want to deploy the plugin is connected to the app.
+2. Click the 'Build Plugin' button.
+3. Click the 'Deploy Plugin' button.
+4. The plugin jar will be copied into the plugin update folder (this is "plugins/update" unless you changed it in bukkit.yml).
+5. If there is a jar with the same name in the plugins folder it will be replaced by the jar in the update folder when you restart the server. Otherwise, you need to manually move the jar from the update folder to the plugins folder before restarting the server.
