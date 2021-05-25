@@ -17,7 +17,7 @@
 
 The permission to use Visual Bukkit commands is `vb.command` (defaults to ops).
 
-## Deploy Plugin To Server
+## Deploying Plugin To Server
 1. Make sure the server to which you want to deploy the plugin is connected to the app.
 2. Click the 'Build Plugin' button.
 3. Click the 'Deploy Plugin' button.
