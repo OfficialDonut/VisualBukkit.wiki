@@ -1,5 +1,5 @@
 ## Installation
-1. Download the Visual Bukkkt plugin jar
+1. Download the Visual Bukkit plugin jar
 2. Add the plugin to a localhost server
 3. The plugin will automatically connect to the Visual Bukkit app when the server starts (if the app is running). The connection can be re-established at any time with the command `/vb connect`.
 
