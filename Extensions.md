@@ -10,7 +10,7 @@
 2. Navigate to `Extensions > Install`
 3. Select the extension jar
 4. Restart Visual Bukkit
-5. Enable the extension on each project that needs it (`Extension > Manage`)
+5. Enable the extension on each project that needs it (`Extensions > Manage`)
 
 ## Developing Extensions
 [Extensions you might find useful to reference.](https://github.com/OfficialDonut/VisualBukkit/tree/master/VB-Extensions)
