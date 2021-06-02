@@ -17,7 +17,7 @@
 * Log - opens the Visual Bukkit log
 
 #### Block Selector (left panel)
-The block selector contains all the blocks that you can add to plugin components in the middle panel. You must add a plugin component to the project with the 'Add Component' button before you can use these blocks. The block selector is divided into several categories; for example, `Entity` contains blocks related to entities.
+The block selector contains all the blocks that you can add to plugin components in the middle panel. You must add a plugin component to the project with the 'Add Component' button before you can use these blocks.
 
 ## Shortcuts
 | Shortcut | Action |
