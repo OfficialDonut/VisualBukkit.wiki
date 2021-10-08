@@ -2,7 +2,7 @@
 | Name  | Link |
 | ------------- | ------------- |
 | bStats  | https://www.dropbox.com/s/5lc2wwetoncutm1/bStats-Extension.jar?dl=0 |
-| PlaceholderAPI  | https://www.dropbox.com/s/bhf1lb8tqrf9kxi/PlaceholderAPI-Extension.jar?dl=0 |
+| PlaceholderAPI  | https://www.dropbox.com/s/1cvm68hii2g2lfd/PlaceholderAPI-Extension.jar?dl=0 |
 | Vault | https://www.dropbox.com/s/vtabxbxo05v3uni/Vault-Extension.jar?dl=0 |
 
 ## Install
