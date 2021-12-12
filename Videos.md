@@ -1,3 +1,6 @@
+**Visual Bukkit 4.7.0**  
+https://www.youtube.com/channel/UCEeZfvMymgOaYDdFaRNEOfQ/featured
+
 **Visual Bukkit Tutorial #1 | How to start & make a Inventory**  
 https://www.youtube.com/watch?v=smXilwNuCU4
 
