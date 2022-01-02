@@ -9,7 +9,7 @@ messages:
 ```
 
 ### Access Config Values
-Use the `Config Value` block along with the `Plugin Config` block to access values from the config.
+Use the `[Config] Config Value` block along with the `[Bukkit] Plugin Config` block to access values from the config.
 
 ![](https://i.imgur.com/hhKKBXE.png)
 
