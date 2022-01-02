@@ -5,7 +5,7 @@ The Visual Bukkit Development Plugin can be added to a localhost server and will
 2. Add the plugin to a localhost server
 3. The plugin will automatically connect to the Visual Bukkit app when the server starts (if the app is running). The connection can be re-established at any time with the command `/vb connect`.
 
-## Deploying Plugin To Server
+## Deploying to Localhost
 1. Make sure the server to which you want to deploy the plugin is connected to the app.
 2. Click the 'Build Plugin' button.
 3. Click the 'Deploy to Localhost' button.
