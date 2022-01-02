@@ -61,7 +61,7 @@ public class ExampleExtension extends VisualBukkitExtension {
 
     @Override
     public void save(Project project, JSONObject data) {
-        // save any data to the JSONObject that needs to be persistent
+        // save any data that needs to be persistent in the JSONObject
         // you probably do not need to use this
     }
 
