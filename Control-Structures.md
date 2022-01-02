@@ -31,14 +31,14 @@ Loops are a programming construct used for iteration. In Visual Bukkit there are
 * While Loop
 
 ### Number Loop
-A number loop is used to iterate a certain number of times. Use the `Loop Number` block to get the loop number.
+A number loop is used to iterate a certain number of times. Use the `[VB] Loop Number` block to get the loop number.
 
 ![](https://i.imgur.com/tC7eGmh.png)
 
 This code broadcasts the numbers from 0 to 4.
 
 ### List Loop
-A list loop is used to loop through each value in a list. Use the `Loop Value` block to get the current value of the loop.
+A list loop is used to loop through each value in a list. Use the `[VB] Loop Value` block to get the current value of the loop.
 
 ![](https://i.imgur.com/qbnNfrs.png)
 
@@ -52,8 +52,8 @@ A while loop will continuously loop while the value in the \<boolean\> slot is t
 This code loops while the value of the `number` variable is greater than 0. Once the variable reaches 0, the loop stops.
 
 ### Other Loop Blocks
-`Stop Loop`  
+`[VB] Stop Loop`  
 Immediately stops the loop.
 
-`Continue Loop`  
+`[VB] Continue Loop`  
 Advances the loop to the next iteration.
