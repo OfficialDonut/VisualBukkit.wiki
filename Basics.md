@@ -1,23 +1,12 @@
-![](https://i.imgur.com/x7uVJIw.png)
+## Blocks
+Plugin components (purple blocks) are the foundation of your plugin. They represent core components like commands and events. Drag the plugin component block from the left panel to the right panel to open a new plugin component tab.
 
-## Editor Components
-#### Menu Bar (top)
-* File - actions related to file management
-* Edit - editing actions (undo and redo)
-* Extensions - extension management
-* Settings - general settings for Visual Bukkit
-* Help - links to where you can get help
+![](https://i.imgur.com/l5olVfT.gif)
+![](https://i.imgur.com/Vau2XiB.gif)
 
-#### Button Bar (bottom)
-* Add Component - adds a plugin component to the project (command, event listener, etc.)
-* Plugin Settings - opens menu for customizing plugin attributes
-* Resource Files - opens the resource files folder, files here will be copied to the plugin folder on the server
-* Build Plugin - builds the plugin jar
-* Deploy Plugin - deploys the plugin to the connected localhost server
-* Log - opens the Visual Bukkit log
+Statements (green blocks) cause an action to occur and are placed in a plugin component. Expressions (orange blocks) return a value and are placed in parameter slots of statements or other expressions.
 
-#### Block Selector (left panel)
-The block selector contains all the blocks that you can add to plugin components in the middle panel. You must add a plugin component to the project with the 'Add Component' button before you can use these blocks.
+![](https://i.imgur.com/Zxjael1.gif)
 
 ## Shortcuts
 | Shortcut | Action |
