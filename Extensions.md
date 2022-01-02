@@ -1,5 +1,5 @@
 ## Installation
-1. [Download](https://github.com/OfficialDonut/VisualBukkitExtensions/releases)
+1. [Download extension jar](https://github.com/OfficialDonut/VisualBukkitExtensions/releases)
 2. Launch Visual Bukkit
 3. Click `Extensions > Manage`
 4. Place the extension jar in the opened folder
