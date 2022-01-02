@@ -1,19 +1,13 @@
-## Download
-| Name  | Link |
-| ------------- | ------------- |
-| bStats  | https://www.dropbox.com/s/5lc2wwetoncutm1/bStats-Extension.jar?dl=0 |
-| PlaceholderAPI  | https://www.dropbox.com/s/1cvm68hii2g2lfd/PlaceholderAPI-Extension.jar?dl=0 |
-| Vault | https://www.dropbox.com/s/vtabxbxo05v3uni/Vault-Extension.jar?dl=0 |
-
-## Install
-1. Launch Visual Bukkit
-2. Navigate to `Extensions > Install`
-3. Select the extension jar
-4. Restart Visual Bukkit
-5. Enable the extension on each project that needs it (`Extensions > Manage`)
+## Installation
+1. [Download](https://github.com/OfficialDonut/VisualBukkitExtensions/releases)
+2. Launch Visual Bukkit
+3. Click `Extensions > Manage`
+4. Place the extension jar in the opened folder
+5. Restart Visual Bukkit
+6. Enable the extension for a project in the plugin settings tab
 
 ## Developing Extensions
-[Extensions you might find useful to reference.](https://github.com/OfficialDonut/VisualBukkit/tree/master/VB-Extensions)
+[Extensions you might find useful to reference.](https://github.com/OfficialDonut/VisualBukkitExtensions)
 
 ### Add Visual Bukkit as a dependency
 <details>
@@ -60,13 +54,19 @@ public class ExampleExtension extends VisualBukkitExtension {
     }
 
     @Override
-    public void activate() {
+    public void activate(Project project) {
         // this runs when a project that has this extension enabled loads
         // you probably do not need to use this
     }
 
     @Override
-    public void deactivate() {
+    public void save(Project project, JSONObject data) {
+        // save any data to the JSONObject that needs to be persistent
+        // you probably do not need to use this
+    }
+
+    @Override
+    public void deactivate(Project project) {
         // this runs when a project that does not have this extension enabled loads (if this extension is activated)
         // you probably do not need to use this
     }
@@ -92,20 +92,22 @@ public class ExampleExtension extends VisualBukkitExtension {
     }
 }
 ```
-* The methods `getName()`, `getVersion()`, `getAuthor()`, and `getDescription()` must be implemented in this class (the information provided by them is displayed in the extension viewer).
-* You may optionally override the methods `activate()`, `deactivate()`, and `setupInfoPane(GridPane gridPane)` if needed.
+* The methods `getName()`, `getVersion()`, `getAuthor()`, and `getDescription()` must be implemented in this class.
+* You may optionally override the methods `activate()`, `save()`, and `deactivate()`.
 * In the constructor of this class you should call BlockRegistry method(s) to register blocks for your extension.
 
 ### Manually Define Blocks
 There are several block classes that you can extend:
-* Expression
+* PluginComponent
 * Statement
-  * PluginComponent
   * Container
+* Expression
+  * SimpleExpression
+  * VarArgsExpression
 
 [Examples of blocks manually defined in Visual Bukkit.](https://github.com/OfficialDonut/VisualBukkit/tree/master/VB-Application/src/main/java/com/gmail/visualbukkit/blocks/definitions)
 
-Call `BlockRegistry#register(VisualBukkitExtension extension, String packageName, ResourceBundle resourceBundle)` to register all block classes within the specified package.
+Call `BlockRegistry#register(VisualBukkitExtension extension, String packageName)` to register all block classes within the specified package.
 
 ### Generate Blocks
 [Download the block generator jar](https://www.dropbox.com/s/f0c04j4oov3fg4d/BlockGenerator.jar?dl=0).
@@ -170,18 +172,9 @@ org.bukkit.scoreboard
 ```
 </details>
 
-The generator will output `Blocks.json` which contains the JSON representation of the blocks along with a language file `Blocks.properties`.
+The generator will output `Blocks.json` which contains the JSON representation of the blocks.
 
-In your extension class, call `BlockRegistry#register(VisualBukkitExtension extension, JSONArray blockArray, ResourceBundle resourceBundle)` to register the generated blocks where the JSONArray is created from the contents of the output file.
+In your extension class, call `BlockRegistry#register(VisualBukkitExtension extension, JSONArray blockArray)` to register the generated blocks where the JSONArray argument is created from the contents of the output file.
 
-### Block Resource Bundles
-For both manually defined and generated blocks you must specify the resource bundle that contains the properties of the blocks.
-```properties
-blockID.descr=A description of the block
-blockID.param=Param1 Name,Param2 Name,Param3 Name
-blockID.title=The Block Title
-```
-The description property is optional, but the title property is required and the number of parameter names must match the number of parameters the block has.
-
-### Deploy the extension
-The last step is to compile the extension into a jar. The jar must have a manifest file with the `main-class` attribute set to the class extending `VisualBukkitExtension`. Remember to shade any external dependencies that are required by the extension but do not shade Visual Bukkit.
+### Deploy Extension
+The last step is to compile the extension into a jar. The jar must have a manifest file with the `main-class` attribute set to the class extending `VisualBukkitExtension`.
