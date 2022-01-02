@@ -13,4 +13,4 @@ Use the `[Config] Config Value` block along with the `[Bukkit] Plugin Config` bl
 
 ![](https://i.imgur.com/hhKKBXE.png)
 
-**Note:** if the config file is not named `config.yml` then the process is similar, but instead of using 'Plugin Config' you will have to load the config from the file manually with 'Config From File`.
+**Note:** if the config file is not named `config.yml` then the process is similar, but instead of using `[Bukkit] Plugin Config` you will have to load the config from the file manually with `[Config] Config From File`.
