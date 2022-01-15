@@ -17,7 +17,7 @@
   * [Procedures & Functions](https://github.com/OfficialDonut/VisualBukkit/wiki/Procedures-&-Functions)
   * [Configs](https://github.com/OfficialDonut/VisualBukkit/wiki/Configs)
 * Miscellaneous
-  * [VB Development Plugin](https://github.com/OfficialDonut/VisualBukkit/wiki/VB-Plugin)
+  * [VB Development Plugin](https://github.com/OfficialDonut/VisualBukkit/wiki/VB-Development-Plugin)
   * [Databases](https://github.com/OfficialDonut/VisualBukkit/wiki/Databases)
   * [Extensions](https://github.com/OfficialDonut/VisualBukkit/wiki/Extensions)
   * [Programming Concepts](https://github.com/OfficialDonut/VisualBukkit/wiki/Programming-Concepts)
