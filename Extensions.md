@@ -110,7 +110,7 @@ There are several block classes that you can extend:
 Call `BlockRegistry#register(VisualBukkitExtension extension, String packageName)` to register all block classes within the specified package.
 
 ### Generate Blocks
-[Download the block generator jar](https://www.dropbox.com/s/gdr62q4eiu2rnmy/BlockGenerator.jar?dl=0).
+[Download the block generator jar](https://www.dropbox.com/s/3q21r59q68c3de7/BlockGenerator.jar?dl=0).
 
 The generator is a doclet so run the Javadoc Tool to use it.
 
