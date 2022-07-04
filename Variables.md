@@ -11,7 +11,6 @@ Variables are used to store a value and to later retrieve the stored value.
   - Saved in "plugins/YourPlugin/data.yml"
 - **Per-Player Variable**
   - Same as a persistent variable except it is tied to a specific player
-  - The player must be online to get/set the value
   - Saved in "plugins/YourPlugin/Player Data/the-uuid-of-the-player.yml"
 
 ![](https://i.imgur.com/bx60ZUz.png)
