@@ -18,7 +18,6 @@
   * [Configs](https://github.com/OfficialDonut/VisualBukkit/wiki/Configs)
 * Miscellaneous
   * [FAQ](https://github.com/OfficialDonut/VisualBukkit/wiki/FAQ)
-  * [VB Development Plugin](https://github.com/OfficialDonut/VisualBukkit/wiki/VB-Development-Plugin)
-  * [Databases](https://github.com/OfficialDonut/VisualBukkit/wiki/Databases)
+  * [Development Assistance Plugin](Development-Assistance-Plugin)
   * [Extensions](https://github.com/OfficialDonut/VisualBukkit/wiki/Extensions)
   * [Programming Concepts](https://github.com/OfficialDonut/VisualBukkit/wiki/Programming-Concepts)
