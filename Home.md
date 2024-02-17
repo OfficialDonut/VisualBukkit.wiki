@@ -3,7 +3,6 @@
 #### Quick Links
 * [Download](https://github.com/OfficialDonut/VisualBukkit/releases)
 * [Discord](https://discord.gg/ugkvGpu)
-* [Patreon](https://www.patreon.com/VisualBukkit)
 
 #### Documentation
 * Syntax
