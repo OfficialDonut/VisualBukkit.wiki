@@ -13,7 +13,7 @@ The permission to use Visual Bukkit commands is `vb.command` (defaults to ops).
 | /vb export loc | player | Export the player's current location. |
 | /vb export block-loc | player | Export the location of the block at which the player is looking. |
 | /vb export chest-inv | player | Export the inventory of the chest at which the player is looking. |
-| /vb export error | console/player | Find the component in the Visual Bukkit project which caused the last exception to occur. See below for more info.  |
+| /vb export error | console/player | Find the component in the Visual Bukkit project which caused the last exception to occur. |
 | /vb deploy | console/player | Deploy the plugin jar to the server. The plugin jar will be copied into the plugin update folder (this is "plugins/update" unless you changed it in bukkit.yml). If there is a jar with the same name in the plugins folder it will be replaced by the jar in the update folder when you restart the server. Otherwise, you need to manually move the jar from the update folder to the plugins folder before restarting the server. |
 
 ## Debug Mode
