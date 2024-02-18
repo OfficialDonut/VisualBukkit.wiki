@@ -9,10 +9,5 @@ Variables are used to store a value and to later retrieve the stored value.
 - **Persistent Variable**
   - Same as a global variable except its value is saved across server restarts
   - Saved in "plugins/YourPlugin/data.yml"
-- **Per-Player Variable**
-  - Same as a persistent variable except it is tied to a specific player
-  - Saved in "plugins/YourPlugin/Player Data/the-uuid-of-the-player.yml"
 
-![](https://i.imgur.com/bx60ZUz.png)
-
-![](https://i.imgur.com/gBxNgp4.png)
+![](https://i.imgur.com/TVTyKUZ.png)
