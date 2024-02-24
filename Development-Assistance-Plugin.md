@@ -38,6 +38,13 @@ grpc:
     truststore:
       file: C:\Users\Example\Desktop\VisualBukkit-Certs.p12
       password: password
+    client-auth:
+      enabled: false
+      keystore:
+        file: C:\Users\Example\Desktop\VisualBukkit-Plugin-Private.p12
+        password: password
+      key:
+        password: password
 ```
 
 Default app configuration: `grpc.properties` (located in the VisualBukkit6 directory in your home directory)
@@ -47,19 +54,26 @@ tls.enabled=false
 tls.keystore.file=C:\\Users\\Example\\Desktop\\VisualBukkit-Private.p12
 tls.keystore.password=password
 tls.key.password=password
+tls.client_auth.enabled=false
+tls.client_auth.truststore.file=C:\\Users\\Example\\Desktop\\VisualBukkit-Plugin-Certs.p12
+tls.client_auth.truststore.password=password
 ```
+
+### Non-Localhost Server
 
 If the app and plugin are on different networks:
 1. Enable port forwarding for TCP port 50051.
 2. Set `grpc.host` to your public IP in `config.yml`.
 
-**Enabling TLS is highly recommended if the app and plugin aren't on the same machine.**
+Enabling TLS is highly recommended if the app and plugin aren't on the same machine.
+
+### TLS
 
 On your computer which has the Visual Bukkit app, use the Java keytool to generate a key pair and a self-signed cert:
 ```
 keytool -genkeypair -keystore VisualBukkit-Private.p12 -alias VisualBukkit -storetype PKCS12 -keyalg RSA -keysize 4096 -validity 365 -ext "SAN=IP:<PUT YOUR PUBLIC IP HERE>"
 ```
-Follow the prompts, it will ask for information to include in the cert, most of the fields can be left blank. Note that the `VisualBukkit-Private.p12` file contains the generated private key so it should never be shared with anyone.
+Follow the prompts, it will ask for information to include in the cert, most of the fields can be left blank. Note that the `VisualBukkit-Private.p12` file contains the private key so it should never be shared with anyone.
 
 Update `grpc.properties`:
 1. Set `tls.enabled` to `true`
@@ -76,9 +90,39 @@ Import the exported cert into a new keystore:
 ```
 keytool -importcert -keystore VisualBukkit-Certs.p12 -alias VisualBukkit -file VisualBukkit-Cert.pem -storetype PKCS12
 ```
-Transfer `VisualBukkit-Certs.p12` to the server which is running the Visual Bukkit plugin.
+Transfer `VisualBukkit-Certs.p12` to the server which has the Visual Bukkit plugin.
 
 Update `config.yml`:
 1. Set `grpc.tls.enabled` to `true`
 2. Set `grpc.tls.truststore.file` to the file path of `VisualBukkit-Certs.p12`
 3. Set `grpc.tls.truststore.password` to the password for the keystore.
+
+### Client Authentication
+
+On the server which has the Visual Bukkit plugin, use the Java keytool to generate a key pair and a self-signed cert:
+```
+keytool -genkeypair -keystore VisualBukkit-Plugin-Private.p12 -alias VisualBukkit -storetype PKCS12 -keyalg RSA -keysize 4096 -validity 365"
+```
+Follow the prompts, it will ask for information to include in the cert, most of the fields can be left blank. Note that the `VisualBukkit-Plugin-Private.p12` file contains the private key so it should never be shared with anyone.
+
+Update `config.yml`:
+1. Set `grpc.tls.client-auth.enabled` to `true`
+2. Set `grpc.tls.client-auth.keystore.file` to the file path of `VisualBukkit-Plugin-Private.p12`
+3. Set `grpc.tls.client-auth.keystore.password` to the password for the keystore.
+4. Set `grpc.tls.client-auth.key.password=password` to the password for the private key (it's the same as the keystore password if you didn't set it)
+
+Export the cert from the keystore:
+```
+keytool -exportcert -keystore VisualBukkit-Plugin-Private.p12 -alias VisualBukkit -rfc -storetype PKCS12 -file VisualBukkit-Plugin-Cert.pem
+```
+
+Import the exported cert into a new keystore:
+```
+keytool -importcert -keystore VisualBukkit-Plugin-Certs.p12 -alias VisualBukkit -file VisualBukkit-Plugin-Cert.pem -storetype PKCS12
+```
+Transfer `VisualBukkit-Plugin-Certs.p12` to your computer which has the Visual Bukkit app.
+
+Update `grpc.properties`:
+1. Set `tls.client_auth.enabled` to `true`
+2. Set `tls.client_auth.truststore.file` to the file path of `VisualBukkit-Plugin-Certs.p12`
+3. Set `tls.client_auth.truststore.password` to the password for the keystore.
