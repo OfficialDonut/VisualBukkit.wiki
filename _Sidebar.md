@@ -1,1 +1,1 @@
-huh
+VisualBukkit Discord: https://discord.gg/ugkvGpu
